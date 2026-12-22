@@ -893,6 +893,16 @@ class Pano extends CI_Controller
         $this->load->view('pano/basic_project_view', $data);
     }
 
+    public function ldg_projec()
+    {
+        $data['rows'][0]['title'] = "LDG - LOUNGE - 360 RENDERING";
+        $data['rows'][0]['url'] = "http://" . $GLOBALS['inerre_vr_backup'] . "/ldgvtour/tour.html";
+        $data['rows'][0]['button_title'] = "see 360 rendering";
+
+        $this->load->helper('url');
+        $this->load->view('pano/basic_project_view', $data);
+    }
+
     public function erni_project()
     {
         $data['rows'][0]['title'] = "ERNI - 360 RENDERING - PHASE 1";
